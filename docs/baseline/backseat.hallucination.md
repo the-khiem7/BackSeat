@@ -24,6 +24,7 @@ code_ref: "unknown"
 | BKS-D9 | Windows Sandbox stays off on the owner PC; sandbox spike dropped | closed | BKS-Q2, BKS-Q3 |
 | BKS-D10 | Build order: hidden desktop first; PrintWindow only | closed | BKS-D1, BKS-D9 |
 | BKS-D11 | Project licence: AGPL-3.0 | closed | - |
+| BKS-D12 | Brand: two panes mark and banner, report card as second picture | closed | - |
 | BKS-Q1 | Screenshots on a hidden desktop | partly answered | BKS-D1 |
 | BKS-Q2 | Sandbox window visibility, start time, RAM | not run | BKS-D9 |
 | BKS-Q3 | Several sandboxes at once | not run | BKS-D9 |
@@ -98,6 +99,13 @@ code_ref: "unknown"
 - Why: the owner chose AGPL-3.0 [user]. Every shipped dependency is permissively licensed, so the combination is allowed [agent].
 - Rejected: leaving the licence undecided - the owner chose a licence [user].
 - Note: `AGPL-3.0-only` rather than "or later" is the narrower reading of "AGPL-3.0"; the owner can widen it later.
+
+### BKS-D12: Brand direction
+
+- Decision: The brand is the "two panes" direction: your screen as a quiet pane behind, the agent hidden desktop as the pane in front with one teal-ringed control. The run report card is the second picture. Calm neutral palette with a single accent, a plain system sans, light and dark pairs, our own vector drawings. Decided by the owner, 2026-12-20.
+- Why: the owner rejected a first round of playful directions and asked for a serious, minimal, premium tone, then picked this direction from three sketches [user].
+- Rejected: a theatre backstage look, a quilted seat look and a press-proof look in round one; a single-ring look and a report-only look in round two - the owner chose two panes with the report card [user].
+- Rules: pictures state only what the code does; no vendor or product names in the repository or the pack; the sketches stay out of version control.
 
 ## Open questions
 

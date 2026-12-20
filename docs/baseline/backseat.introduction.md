@@ -81,4 +81,4 @@ Simplest setup the core must work on: Windows 10 1903 Pro for clean Windows mode
 - The inside agent runs on a clean Windows with no runtime installed, so it ships as one self-contained executable.
 - Any screen added later (for example an HTML report or a live viewer) needs a sketch the owner approves before code (BKS-D7).
 - Public project material names no other product as the source of the idea.
-- Brand, README and landing page are the maintainer's work; the owner picks a brand direction from sketches first.
+- Brand and README are the maintainer's work (BKS-D12). A landing page needs its own owner go.

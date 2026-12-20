@@ -94,5 +94,5 @@ The clean Windows half of BKS-D1, on the compatibility floor from BKS-D8. Starts
 
 ## Next action
 
-- The owner picks a brand direction from the sketches; then the README and landing page follow. No UI exists in the MVP; any future screen needs an approved sketch first (BKS-D7).
-- Open for later: clean Windows mode (Phase 5) needs a PC with Windows Sandbox on, and the other rows of the test matrix need other machines.
+- Brand, banner, mark, report figure and README are built from the chosen direction. The repository stays private until the owner decides to publish it.
+- Open for later: a landing page (needs an owner go), clean Windows mode (Phase 5, needs a PC with Windows Sandbox on), and the other rows of the test matrix (need other machines). Any future screen needs an approved sketch first (BKS-D7).
