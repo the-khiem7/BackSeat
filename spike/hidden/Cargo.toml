@@ -1,0 +1,12 @@
+[package]
+name = "hidden"
+version = "0.0.0"
+edition = "2021"
+publish = false
+license = "AGPL-3.0-only"
+[dependencies]
+uiautomation = "0.16"
+[dependencies.windows]
+version = "0.58"
+features = ["Win32_Foundation","Win32_UI_WindowsAndMessaging","Win32_Graphics_Gdi","Win32_System_StationsAndDesktops","Win32_System_Threading","Win32_Security","Win32_Storage_Xps","Win32_System_LibraryLoader","Graphics_Capture","Graphics_DirectX","Graphics_DirectX_Direct3D11","Win32_System_WinRT","Win32_System_WinRT_Graphics_Capture","Win32_System_WinRT_Direct3D11","Win32_Graphics_Direct3D11","Win32_Graphics_Direct3D","Win32_Graphics_Dxgi","Win32_Graphics_Dxgi_Common","Foundation"]
+

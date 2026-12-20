@@ -1,0 +1,6 @@
+target/
+.scratch/
+spike/fixture-wpf/bin/
+spike/fixture-wpf/obj/
+spike/fixture-wv2/bin/
+spike/fixture-wv2/obj/

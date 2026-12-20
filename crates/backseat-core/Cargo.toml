@@ -1,0 +1,19 @@
+[package]
+name = "backseat-core"
+version = "0.0.0"
+edition = "2021"
+publish = false
+license = "AGPL-3.0-only"
+
+[dependencies]
+uiautomation = "0.16"
+png = "0.17"
+serde_json = "1"
+tungstenite = "0.24"
+serde = { version = "1", features = ["derive"] }
+
+[dependencies.windows]
+version = "0.58"
+features = ["Win32_Foundation", "Win32_UI_WindowsAndMessaging", "Win32_Graphics_Gdi", "Win32_System_StationsAndDesktops", "Win32_System_Threading", "Win32_Security", "Win32_Storage_Xps", "Win32_System_JobObjects", "Win32_System_ProcessStatus", "Win32_System_SystemInformation", "Wdk_System_SystemServices"]
+
+

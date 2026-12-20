@@ -1,0 +1,10 @@
+[workspace]
+resolver = "2"
+members = ["crates/backseat-core", "crates/backseat", "crates/mcp-check", "spike/fixture-native", "spike/hidden"]
+
+
+[profile.release]
+opt-level = "s"
+lto = "fat"
+codegen-units = 1
+strip = "symbols"
