@@ -30,6 +30,14 @@ code_ref: "unknown"
 - Clean-folder run: the copied executable ran with the path variable reduced to the Windows system folder: doctor answered, and the full scripted client check passed against it (48 passed checks, 0 failed, 924 pointer and foreground samples with no change).
 - Remaining rule: repeat the scan on every executable before it leaves this PC.
 
+## Release 0.1.0 (2026-12-30)
+
+- Tag `v0.1.0` on the commit that sets the version; GitHub release with two assets: `backseat-v0.1.0-windows-x64.exe` (2809856 bytes) and its `.sha256` file. SHA-256 of the executable: `e0f95d6ec57c0217d260fd2d68e003d13c6630da7c8f887a3e704d8d45fd6835`.
+- Built as in the recipe above with path remapping. Leak scan of the executable: 35 terms as ASCII, forward-slash form and UTF-16, no hit. Imports: Windows system libraries only.
+- Client check against the release executable from a clean folder with the path variable cut to the system folder: 48 checks passed, 0 failed, 969 pointer and foreground samples with no change; the handshake reports the product name and version 0.1.0.
+- The release notes copy the limits section of the README. A fresh download of both assets matched the recorded hash.
+- Not code-signed.
+
 ## Test matrix
 
 | Windows | Edition | Status | What is missing |
