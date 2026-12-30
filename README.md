@@ -43,15 +43,24 @@ A scripted run writes a report folder: `report.json`, `report.md` and one PNG pe
   </picture>
 </p>
 
-## Build
+## Get it
 
-You need Windows, Rust (stable, MSVC toolchain) and the Visual Studio build tools.
+**Download.** The [latest release](https://github.com/the-khiem7/BackSeat/releases/latest) has `backseat-v0.1.0-windows-x64.exe` and a `.sha256` file next to it. Check the download before you run it:
+
+```powershell
+(Get-FileHash .\backseat-v0.1.0-windows-x64.exe -Algorithm SHA256).Hash.ToLower()
+# compare with the hash in backseat-v0.1.0-windows-x64.exe.sha256
+```
+
+The executable is a single static file for 64-bit Windows with no installer and no redistributable. It is not code-signed, so Windows may show a warning on first run.
+
+**Or build it.** You need Windows, Rust (stable, MSVC toolchain) and the Visual Studio build tools.
 
 ```powershell
 cargo build --release -p backseat
 ```
 
-The C runtime is linked statically, so the executable needs no redistributable. The result is `target\release\backseat.exe` (about 2.7 MB). There are no prebuilt releases yet.
+The result is `target\release\backseat.exe` (about 2.7 MB).
 
 ## Use it from an MCP client
 
