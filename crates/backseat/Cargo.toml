@@ -1,12 +1,12 @@
 [package]
 name = "backseat"
-version = "0.0.0"
+version = "0.1.0"
 edition = "2021"
 publish = false
 license = "AGPL-3.0-only"
 
 [dependencies]
-backseat-core = { version = "0.0.0", path = "../backseat-core" }
+backseat-core = { version = "0.1.0", path = "../backseat-core" }
 base64 = "0.23.1"
 rmcp = { version = "3.16.0", features = ["server", "transport-io", "macros"] }
 schemars = "1.2.3"
